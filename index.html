@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+        <head>
+            <title> Secret Code</title>
+            <meta charset=" UTF-8">
+            <meta name="viewport" content="width-device-width initial-scale=1.0">
+            <link rel="stylesheet" href="style.css">
+        </head>
+    <body>
+        <script src="script.js"></script>
+            <nav class="Header">
+                <a href="#first"><button class="btn1" onclick="myPage('first')">Encryption</button></a>
+                <a href="#second"><button class="btn2" onclick="myPage('second')">Decryption</button></a>
+            </nav>
+
+            <section class="page first" id="first">
+                <div class="Face1">
+                <h3> Encryption</h3>
+                <textarea id="inputText" placeholder="Enter Text"></textarea><br><br>
+                <button type="button" onclick="encryptText()">Encrypt</button>
+              </div>
+
+              <div class="sub1">
+                <textarea id="encryptedText"></textarea><br><br>
+                <button type="button" onclick="copyencryptText()">Copy</button>
+              </div>
+            </section>
+
+            <section class="page second" id="second">
+              <div class="Face2">
+                <h3> Decryption</h3>
+                <textarea id="decryptInput" placeholder="Paste Text"></textarea><br><br>
+                <button type="button" onclick="decryptText()">Decrypt</button>
+              </div>
+
+            <div class="sub2">
+                <textarea id = "decryptedText"></textarea><br><br>
+                <button type="button" onclick="copydecryptText()">Copy</button>
+                </div>
+            </section>
+
+    </body>
+
+</html>
+

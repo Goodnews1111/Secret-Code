@@ -1,0 +1,113 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.Header {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    padding: 18px;
+    width: 350px;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 2px 2px 1px rgb(241, 241, 241);
+} 
+.Header button {
+    padding: 10px;
+    margin-left:10px;
+    border-radius: 20px;
+    text-align: center;
+    width:150px;
+    cursor: pointer;
+    border: none;
+}
+.btn1 {
+    background-color: rgb(103, 255, 26);
+    box-shadow: 2px 2px 2px rgb(39, 43, 36);
+}
+.btn2 {
+    box-shadow: 2px 2px 2px rgb(39, 43, 36);
+}
+.btn2:hover {
+    background-color: rgb(255, 82, 39)
+}
+.first {
+    margin-top: 150px;
+    display: flex;
+    position: relative;
+    align-items: center;
+    gap: 60px;
+    justify-content: center;
+    text-align: center;
+}
+.Face1 h3 {
+    font-size: 30px;
+    font-weight: 700;
+}
+.first button{
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px rgb(57, 57, 57);
+    background-color: rgb(255, 255, 255);
+    border: 1px solid transparent;
+    color:  rgb(103, 255, 26);
+}
+textarea {
+    text-indent: 20px;
+    padding: 15px;
+    background-color: rgb(174, 255, 133);
+    height: 200px;
+    resize: none;
+    width: 250px
+}
+.sub1 {
+    margin-top: 30px;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+.second {
+    margin-top: 150px;
+    display: none;
+    position: relative;
+    align-items: center;
+    gap: 60px;
+    justify-content: center;
+    text-align: center;
+}
+.Face2 h3 {
+    font-size: 30px;
+    font-weight: 700;
+}
+.second button{
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px rgb(57, 57, 57);
+    background-color: rgb(255, 255, 255);
+    border: 1px solid transparent;
+    color:  rgb(255, 82, 39);
+}
+textarea:hover{
+    border: 1px solid rgb(255, 82, 39);
+}
+.second textarea {
+    text-indent: 20px;
+    padding: 15px;
+    background-color: rgb(255, 161, 138);
+    height: 200px;
+    resize: none;
+    width: 250px
+}
+.sub2 {
+    margin-top: 30px;
+}
